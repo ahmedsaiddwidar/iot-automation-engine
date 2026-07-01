@@ -1,0 +1,11 @@
+{
+  "tick_hz": 20,
+  "devices": [
+    { "id": "living_temp", "type": "temperature_sensor",
+      "params": { "ambient": 21.0, "noise": 0.2 } },
+    { "id": "thermostat",  "type": "thermostat",
+      "params": { "target": 21.0, "power": 0.5 } },
+    { "id": "porch_light", "type": "light",
+      "params": { "on": false } }
+  ]
+}
